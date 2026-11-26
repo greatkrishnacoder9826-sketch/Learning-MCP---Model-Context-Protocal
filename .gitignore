@@ -5,6 +5,11 @@ build/
 dist/
 wheels/
 *.egg-info
+.evn
+
+.env
+.env.*
+!.env.example
 
 # Virtual environments
 .venv

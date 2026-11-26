@@ -35,3 +35,11 @@ Resource: AI application ko information provide karta hai, jaise project documen
 # MCP Prompts
 
 > Prompts: reusable instructions ya templates provide karte hain, jinhe AI application use kar sakti hai.
+
+
+# LLM (Large Language Model) integration to My MCP Server--26-11-2026
+```
+Abhi tak tumhara MCP server tools provide karta tha, aur client un tools ko khud select karke call karta tha. Ab hum AI ko add karenge, taaki woh user ki baat samajh sake. Uske baad AI ko tumhare MCP tools use karna sikhayenge.
+
+Hum Groq API + Python + tumhara existing MCP server use karenge. Groq ka Python SDK chat responses generate kar sakta hai aur baad mein isi integration mein tool calling bhi add kar sakte hain.
+```
