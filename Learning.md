@@ -43,3 +43,5 @@ Abhi tak tumhara MCP server tools provide karta tha, aur client un tools ko khud
 
 Hum Groq API + Python + tumhara existing MCP server use karenge. Groq ka Python SDK chat responses generate kar sakta hai aur baad mein isi integration mein tool calling bhi add kar sakte hain.
 ```
+
+
