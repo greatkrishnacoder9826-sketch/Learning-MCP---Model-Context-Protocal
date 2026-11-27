@@ -21,7 +21,7 @@ response = client.chat.completions.create(
         },
         {
             "role": "user",
-            "content": "MCP server kya hota hai? Ek simple example do."
+            "content": "MCP server kya hota hai? Ek simple example do. 200 words mein explain karo."
         }
     ],
 )
